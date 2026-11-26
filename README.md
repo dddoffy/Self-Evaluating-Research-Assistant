@@ -67,7 +67,7 @@ research-agent-app/
 ### Local (Cloud Shell / ADC)
 ```bash
 pip install -r requirements.txt
-export GOOGLE_CLOUD_PROJECT=209161055461
+export GOOGLE_CLOUD_PROJECT=YOUR_PROJECT_ID
 export GOOGLE_CLOUD_LOCATION=global
 export GEMINI_MODEL=gemini-3.8-flash
 python3 -m uvicorn app.main:app --host 0.0.0.0 --port 8000
