@@ -80,7 +80,7 @@ gcloud run deploy research-agent \
   --region europe-west1 \
   --project self-evaluating-assistant \
   --allow-unauthenticated \
-  --set-env-vars "GOOGLE_CLOUD_PROJECT=209161055461,GOOGLE_CLOUD_LOCATION=global,GEMINI_MODEL=gemini-3.8-flash"
+  --set-env-vars "GOOGLE_CLOUD_PROJECT=YOUR_PROJECT_ID,GOOGLE_CLOUD_LOCATION=global,GEMINI_MODEL=gemini-3.8-flash"
 ```
 
 ---
