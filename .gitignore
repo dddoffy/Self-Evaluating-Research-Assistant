@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+backups/
+approved_briefs/
+needs_review/
+.DS_Store
+*.bak
