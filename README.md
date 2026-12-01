@@ -3,7 +3,7 @@
 
 A serverless, self-evaluating research microservice built with **Python**, **FastAPI**, **Pydantic**, and **Gemini (`gemini-3.8-flash`)** on **Vertex AI**, deployed on **Google Cloud Run** (`europe-west1`) using **Application Default Credentials (ADC)**—with zero hardcoded API keys.
 
-**Live Demo:** https://research-agent-209161055461.europe-west1.run.app
+
 
 ---
 
